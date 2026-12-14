@@ -10,8 +10,6 @@ Submitted by:
 
 
 Open `index.html` in a browser. No installs needed.
-## Project Overview
-This website was developed by BSIS 3rd year students as part of their Web Development (CC 312) course at the Technological University of the Philippines – College of Science. It is a centralized website for Café BLK & BRWN, a multi-branch coffee shop and restaurant brand based in Tanza, Cavite. It showcases the café's menu, seven branches, gallery, and contact information, and lets customers request a table through a Reserve a Table page.
 
 ## Purpose
 To give Café BLK & BRWN one official online place where customers can discover the brand, browse the menu, find the nearest branch, request a table, and contact the café, instead of searching across Facebook, Instagram, and Google listings.
@@ -21,7 +19,7 @@ To give Café BLK & BRWN one official online place where customers can discover 
 - **Ramlei Cyrus C. De Guzman** – UI/UX Designer
 - **John Michael C. Litana** – Front-End Developer
 - **Stephanie N. Cuajao** – Content Writer & Researcher
-- **Jiano Freo Magtangob** – Web Developer
+- **Jiano Freo Magtangob** – Full-stack Developer
 - **Ericka R. Nucos** – Content Writer
 
 Submitted to: Prof. Mary Joy D. Viñas
